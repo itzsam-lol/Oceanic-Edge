@@ -1,0 +1,97 @@
+{
+    "ports": [
+        {
+            "name": "Port of Long Beach",
+            "country": "USA",
+            "ticker_exposure": [
+                "WMT",
+                "TGT",
+                "UPS"
+            ],
+            "anchorage_polygon": [
+                [
+                    33.72,
+                    -118.25
+                ],
+                [
+                    33.72,
+                    -118.15
+                ],
+                [
+                    33.65,
+                    -118.15
+                ],
+                [
+                    33.65,
+                    -118.25
+                ],
+                [
+                    33.72,
+                    -118.25
+                ]
+            ]
+        },
+        {
+            "name": "Port of Shanghai",
+            "country": "China",
+            "ticker_exposure": [
+                "BABA",
+                "JD",
+                "MAERSK.B"
+            ],
+            "anchorage_polygon": [
+                [
+                    31.25,
+                    122.50
+                ],
+                [
+                    31.25,
+                    122.70
+                ],
+                [
+                    31.05,
+                    122.70
+                ],
+                [
+                    31.05,
+                    122.50
+                ],
+                [
+                    31.25,
+                    122.50
+                ]
+            ]
+        },
+        {
+            "name": "Port of Rotterdam",
+            "country": "Netherlands",
+            "ticker_exposure": [
+                "VWS.CO",
+                "ASML",
+                "DHL"
+            ],
+            "anchorage_polygon": [
+                [
+                    51.95,
+                    3.80
+                ],
+                [
+                    51.95,
+                    4.20
+                ],
+                [
+                    51.85,
+                    4.20
+                ],
+                [
+                    51.85,
+                    3.80
+                ],
+                [
+                    51.95,
+                    3.80
+                ]
+            ]
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data & Models (Local artifacts)
+data/*.csv
+data/*.jpg
+data/*.png
+models/*.pt
+models/*.onnx
+
+# IDEs
+.vscode/
+.idea/
+*.swp
